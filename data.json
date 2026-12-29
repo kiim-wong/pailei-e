@@ -1,1 +1,201 @@
-[{"date":"2026-12-29","total":50.0,"status":"","source":"稳健双因子 · 分钟估价 · 盘后复算","risk":"弱势半仓 · 盘后复算","rows":[{"code":"000795.SZ","name":"英洛华","weight":10.0,"entry":10.6324,"exit":null,"net":null,"open":true,"status":"待卖出"},{"code":"000026.SZ","name":"飞亚达","weight":10.0,"entry":30.8767,"exit":null,"net":null,"open":true,"status":"待卖出"},{"code":"600105.SH","name":"永鼎股份","weight":10.0,"entry":20.94,"exit":null,"net":null,"open":true,"status":"待卖出"},{"code":"300488.SZ","name":"恒锋工具","weight":10.0,"entry":53.2043,"exit":null,"net":null,"open":true,"status":"待卖出"},{"code":"300454.SZ","name":"深信服","weight":10.0,"entry":170.3886,"exit":null,"net":null,"open":true,"status":"待卖出"}]},{"date":"2026-12-28","total":66.67,"source":"历史成交","rows":[{"code":"002292.SZ","name":"奥飞娱乐","weight":33.33,"entry":8.4539,"exit":8.0,"exit_date":"2026-12-29","net":-5.437251803664367,"open":false,"status":""},{"code":"301261.SZ","name":"恒工精密","weight":33.33,"entry":85.6971,"exit":89.6,"exit_date":"2026-12-29","net":4.479022018159307,"open":false,"status":""}]},{"date":"2026-12-25","total":100.0,"source":"历史成交","rows":[{"code":"603626.SH","name":"科森科技","weight":50.0,"entry":33.1875,"exit":29.63,"exit_date":"2026-12-28","net":-10.78,"open":false,"status":""},{"code":"603009.SH","name":"北特科技","weight":50.0,"entry":83.0,"exit":78.48,"exit_date":"2026-12-28","net":-5.51,"open":false,"status":""}]},{"date":"2026-12-24","total":66.67,"source":"历史成交","rows":[{"code":"603232.SH","name":"格尔软件","weight":33.33,"entry":21.8,"exit":22.31,"exit_date":"2026-12-25","net":2.27,"open":false,"status":""},{"code":"300473.SZ","name":"德尔股份","weight":33.33,"entry":58.6473,"exit":61,"exit_date":"2026-12-25","net":3.94,"open":false,"status":""}]},{"date":"2026-12-23","total":0.0,"source":"历史成交","rows":[]},{"date":"2026-12-22","total":100.0,"source":"历史成交","rows":[{"code":"605488.SH","name":"福莱新材","weight":50.0,"entry":57.2,"exit":52.72,"exit_date":"2026-12-23","net":-7.9,"open":false,"status":""},{"code":"300473.SZ","name":"德尔股份","weight":50.0,"entry":62.72,"exit":60.39,"exit_date":"2026-12-23","net":-3.78,"open":false,"status":""}]},{"date":"2026-12-21","total":100.0,"source":"历史成交","rows":[{"code":"300473.SZ","name":"德尔股份","weight":100.0,"entry":52.5414,"exit":61.83,"exit_date":"2026-12-22","net":17.59,"open":false,"status":""}]}]
+[
+  {
+    "date": "2026-12-29",
+    "total": 50.0,
+    "status": "",
+    "source": "稳健双因子 · 分钟估价 · 盘后复算",
+    "risk": "弱势半仓 · 盘后复算",
+    "rows": [
+      {
+        "code": "000795.SZ",
+        "name": "英洛华",
+        "weight": 10.0,
+        "entry": 10.6324,
+        "exit": null,
+        "net": null,
+        "open": true,
+        "status": "待卖出"
+      },
+      {
+        "code": "000026.SZ",
+        "name": "飞亚达",
+        "weight": 10.0,
+        "entry": 30.8767,
+        "exit": null,
+        "net": null,
+        "open": true,
+        "status": "待卖出"
+      },
+      {
+        "code": "600105.SH",
+        "name": "永鼎股份",
+        "weight": 10.0,
+        "entry": 20.94,
+        "exit": null,
+        "net": null,
+        "open": true,
+        "status": "待卖出"
+      },
+      {
+        "code": "300488.SZ",
+        "name": "恒锋工具",
+        "weight": 10.0,
+        "entry": 53.2043,
+        "exit": null,
+        "net": null,
+        "open": true,
+        "status": "待卖出"
+      },
+      {
+        "code": "300454.SZ",
+        "name": "深信服",
+        "weight": 10.0,
+        "entry": 170.3886,
+        "exit": null,
+        "net": null,
+        "open": true,
+        "status": "待卖出"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "total": 66.67,
+    "source": "历史成交",
+    "rows": [
+      {
+        "code": "002292.SZ",
+        "name": "奥飞娱乐",
+        "weight": 33.33,
+        "entry": 8.4539,
+        "exit": 8.0,
+        "exit_date": "2026-12-29",
+        "net": -5.437251803664367,
+        "open": false,
+        "status": ""
+      },
+      {
+        "code": "301261.SZ",
+        "name": "恒工精密",
+        "weight": 33.33,
+        "entry": 85.6971,
+        "exit": 89.6,
+        "exit_date": "2026-12-29",
+        "net": 4.479022018159307,
+        "open": false,
+        "status": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "total": 100.0,
+    "source": "历史成交",
+    "rows": [
+      {
+        "code": "603626.SH",
+        "name": "科森科技",
+        "weight": 50.0,
+        "entry": 33.1875,
+        "exit": 29.63,
+        "exit_date": "2026-12-28",
+        "net": -10.78,
+        "open": false,
+        "status": ""
+      },
+      {
+        "code": "603009.SH",
+        "name": "北特科技",
+        "weight": 50.0,
+        "entry": 83.0,
+        "exit": 78.48,
+        "exit_date": "2026-12-28",
+        "net": -5.51,
+        "open": false,
+        "status": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "total": 66.67,
+    "source": "历史成交",
+    "rows": [
+      {
+        "code": "603232.SH",
+        "name": "格尔软件",
+        "weight": 33.33,
+        "entry": 21.8,
+        "exit": 22.31,
+        "exit_date": "2026-12-25",
+        "net": 2.27,
+        "open": false,
+        "status": ""
+      },
+      {
+        "code": "300473.SZ",
+        "name": "德尔股份",
+        "weight": 33.33,
+        "entry": 58.6473,
+        "exit": 61,
+        "exit_date": "2026-12-25",
+        "net": 3.94,
+        "open": false,
+        "status": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "total": 0.0,
+    "source": "历史成交",
+    "rows": []
+  },
+  {
+    "date": "2026-12-22",
+    "total": 100.0,
+    "source": "历史成交",
+    "rows": [
+      {
+        "code": "605488.SH",
+        "name": "福莱新材",
+        "weight": 50.0,
+        "entry": 57.2,
+        "exit": 52.72,
+        "exit_date": "2026-12-23",
+        "net": -7.9,
+        "open": false,
+        "status": ""
+      },
+      {
+        "code": "300473.SZ",
+        "name": "德尔股份",
+        "weight": 50.0,
+        "entry": 62.72,
+        "exit": 60.39,
+        "exit_date": "2026-12-23",
+        "net": -3.78,
+        "open": false,
+        "status": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "total": 100.0,
+    "source": "历史成交",
+    "rows": [
+      {
+        "code": "300473.SZ",
+        "name": "德尔股份",
+        "weight": 100.0,
+        "entry": 52.5414,
+        "exit": 61.83,
+        "exit_date": "2026-12-22",
+        "net": 17.59,
+        "open": false,
+        "status": ""
+      }
+    ]
+  }
+]
