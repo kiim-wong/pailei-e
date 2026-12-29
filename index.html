@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>稳健双因子模拟仓 · 近 7 个交易日</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css?v=20261229">
+  <script defer src="quotes.js?v=20261229"></script>
+  <script defer src="app.js?v=20261229"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1><span class="mark" aria-hidden="true"></span>稳健双因子模拟仓</h1>
+      <div class="range">近 7 个交易日 <span id="range"></span></div>
+    </header>
+    <section aria-label="近七个交易日的操作明细">
+      <div class="columns" aria-hidden="true">
+        <span>开仓日</span><span>建议总仓位</span><span>股票 / 代码</span>
+        <span>建议仓位</span><span>开仓价</span><span>次日卖出价</span><span>次日净收益率</span>
+      </div>
+      <div id="records"></div>
+    </section>
+    <p id="notice" role="status"></p>
+    <footer>IMXD_20 &lt; 0.75，09:25 风控决定建议仓位。开仓估价采用首分钟成交均价（剔除集合竞价），约对应 09:30:30。未卖出股票仅在盘中每分钟刷新行情。净收益率扣除买卖费用。原策略记录沿用当日规则。</footer>
+  </main>
+</body>
+</html>
