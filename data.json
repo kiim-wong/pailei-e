@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-30",
+    "total": 100.0,
+    "status": "",
+    "source": "稳健双因子 · 分钟估价",
+    "risk": "正常满仓",
+    "rows": [
+      {
+        "code": "301165.SZ",
+        "name": "锐捷网络",
+        "weight": 50.0,
+        "entry": null,
+        "exit": null,
+        "net": null,
+        "open": false,
+        "status": "待首分钟估价"
+      },
+      {
+        "code": "300579.SZ",
+        "name": "数字认证",
+        "weight": 50.0,
+        "entry": null,
+        "exit": null,
+        "net": null,
+        "open": false,
+        "status": "待首分钟估价"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "total": 50.0,
     "status": "",
@@ -11,50 +40,55 @@
         "name": "英洛华",
         "weight": 10.0,
         "entry": 10.6324,
-        "exit": null,
-        "net": null,
-        "open": true,
-        "status": "待卖出"
+        "exit": 11.76,
+        "exit_date": "2026-12-30",
+        "net": 10.49504474667926,
+        "open": false,
+        "status": ""
       },
       {
         "code": "000026.SZ",
         "name": "飞亚达",
         "weight": 10.0,
         "entry": 30.8767,
-        "exit": null,
-        "net": null,
-        "open": true,
-        "status": "待卖出"
+        "exit": 32.23,
+        "exit_date": "2026-12-30",
+        "net": 4.275587636298495,
+        "open": false,
+        "status": ""
       },
       {
         "code": "600105.SH",
         "name": "永鼎股份",
         "weight": 10.0,
         "entry": 20.94,
-        "exit": null,
-        "net": null,
-        "open": true,
-        "status": "待卖出"
+        "exit": 20.86,
+        "exit_date": "2026-12-30",
+        "net": -0.4848018672749421,
+        "open": false,
+        "status": ""
       },
       {
         "code": "300488.SZ",
         "name": "恒锋工具",
         "weight": 10.0,
         "entry": 53.2043,
-        "exit": null,
-        "net": null,
-        "open": true,
-        "status": "待卖出"
+        "exit": 53.65,
+        "exit_date": "2026-12-30",
+        "net": 0.7244012228263319,
+        "open": false,
+        "status": ""
       },
       {
         "code": "300454.SZ",
         "name": "深信服",
         "weight": 10.0,
         "entry": 170.3886,
-        "exit": null,
-        "net": null,
-        "open": true,
-        "status": "待卖出"
+        "exit": 178.0,
+        "exit_date": "2026-12-30",
+        "net": 4.354882051366293,
+        "open": false,
+        "status": ""
       }
     ]
   },
@@ -175,24 +209,6 @@
         "exit": 60.39,
         "exit_date": "2026-12-23",
         "net": -3.78,
-        "open": false,
-        "status": ""
-      }
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "total": 100.0,
-    "source": "历史成交",
-    "rows": [
-      {
-        "code": "300473.SZ",
-        "name": "德尔股份",
-        "weight": 100.0,
-        "entry": 52.5414,
-        "exit": 61.83,
-        "exit_date": "2026-12-22",
-        "net": 17.59,
         "open": false,
         "status": ""
       }
