@@ -10,21 +10,21 @@
         "code": "301165.SZ",
         "name": "锐捷网络",
         "weight": 50.0,
-        "entry": null,
+        "entry": 77.956,
         "exit": null,
         "net": null,
-        "open": false,
-        "status": "待首分钟估价"
+        "open": true,
+        "status": "待卖出"
       },
       {
         "code": "300579.SZ",
         "name": "数字认证",
         "weight": 50.0,
-        "entry": null,
+        "entry": 30.2664,
         "exit": null,
         "net": null,
-        "open": false,
-        "status": "待首分钟估价"
+        "open": true,
+        "status": "待卖出"
       }
     ]
   },
