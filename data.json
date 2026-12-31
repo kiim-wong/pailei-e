@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-31",
+    "total": 0.0,
+    "status": "无过筛标的 · 今日空仓观望",
+    "source": "稳健双因子 · 分钟估价",
+    "risk": "正常满仓",
+    "rows": []
+  },
+  {
     "date": "2026-12-30",
     "total": 100.0,
     "status": "",
@@ -11,20 +19,22 @@
         "name": "锐捷网络",
         "weight": 50.0,
         "entry": 77.956,
-        "exit": null,
-        "net": null,
-        "open": true,
-        "status": "待卖出"
+        "exit": 81.72,
+        "exit_date": "2026-12-31",
+        "net": 4.752895786323474,
+        "open": false,
+        "status": ""
       },
       {
         "code": "300579.SZ",
         "name": "数字认证",
         "weight": 50.0,
         "entry": 30.2664,
-        "exit": null,
-        "net": null,
-        "open": true,
-        "status": "待卖出"
+        "exit": 31.22,
+        "exit_date": "2026-12-31",
+        "net": 3.076430689684906,
+        "open": false,
+        "status": ""
       }
     ]
   },
@@ -184,34 +194,5 @@
     "total": 0.0,
     "source": "历史成交",
     "rows": []
-  },
-  {
-    "date": "2026-12-22",
-    "total": 100.0,
-    "source": "历史成交",
-    "rows": [
-      {
-        "code": "605488.SH",
-        "name": "福莱新材",
-        "weight": 50.0,
-        "entry": 57.2,
-        "exit": 52.72,
-        "exit_date": "2026-12-23",
-        "net": -7.9,
-        "open": false,
-        "status": ""
-      },
-      {
-        "code": "300473.SZ",
-        "name": "德尔股份",
-        "weight": 50.0,
-        "entry": 62.72,
-        "exit": 60.39,
-        "exit_date": "2026-12-23",
-        "net": -3.78,
-        "open": false,
-        "status": ""
-      }
-    ]
   }
 ]
